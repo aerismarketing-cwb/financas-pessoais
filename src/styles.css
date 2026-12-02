@@ -1,0 +1,34 @@
+/* Base */
+html, body, #root { height: 100%; }
+body { margin: 0; background: #F2F1EC; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+input, select, button { font: inherit; }
+*:focus-visible { outline: 2px solid #5B4CF5; outline-offset: 2px; }
+input:focus-visible, select:focus-visible { outline: none; }
+
+/* Estilos do app (vindos do protótipo) */
+body{font-family:Inter,system-ui,sans-serif;color:#111214}
+button{font-family:inherit;border:0;cursor:pointer;color:inherit;background:none;padding:0}
+.ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.h{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.02em}
+.scr{position:absolute;top:0;left:0;right:0;bottom:84px;overflow-y:auto;padding:20px 20px 32px;box-sizing:border-box;scrollbar-width:none}
+.row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.card{background:#fff;border-radius:22px;padding:16px}
+.chip{flex:none;display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:999px;background:#fff;border:1.5px solid #E4E2DA;font-size:14px;font-weight:500;white-space:nowrap}
+.chip.on{background:#111214;color:#fff;border-color:#111214}
+.chip.t{padding:0 14px}
+.lbl{font-size:12px;font-weight:600;color:#5F6168;text-transform:uppercase;letter-spacing:.06em}
+.dot{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;flex:none}
+.mini{width:28px;height:28px;border-radius:999px;display:grid;place-items:center;color:#fff;flex:none}
+.tx{display:flex;align-items:center;gap:12px;padding:10px 0}
+.key{height:48px;border-radius:14px;background:#F2F1EC;font-size:22px;font-weight:500;font-family:'Space Grotesk',sans-serif}
+.key:active{background:#E4E2DA}
+.nav{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;font-weight:600;color:#5F6168;height:60px}
+.nav.on{color:#111214}
+.seg{flex:1;height:38px;border-radius:11px;font-size:13px;font-weight:600;color:#5F6168}
+.seg.on{background:#fff;color:#111214;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.bar{height:8px;border-radius:99px;background:#EEEDE7;overflow:hidden}
+.inp{width:100%;box-sizing:border-box;height:46px;border-radius:14px;border:1.5px solid #E4E2DA;padding:0 14px;font:inherit;font-size:15px;background:#fff;outline:none}
+.inp:focus{border-color:#5B4CF5}
+.link{font-size:14px;font-weight:600;color:#5B4CF5;height:32px}
+.scr::-webkit-scrollbar, .row::-webkit-scrollbar { display: none; }
+button:disabled { cursor: default; }
